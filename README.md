@@ -1,5 +1,5 @@
 Lab 1 - EV Charging Station Reservation System
-
+Name:Prachi Ganesh Joshi      SRN:PES1UG24CS325      Sec:F
 Overview
 
 This repository contains the work completed for Lab 1: Requirements Engineering & UML Use-Case Modelling.
